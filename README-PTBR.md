@@ -13,6 +13,12 @@ Player de músicas locais e sistema de áudio imersivo para GTA VI no PS5, criad
 
 **[Baixar Track Menu Beta 0.4.2](https://github.com/yDarkJS/Track-Menu/releases/tag/v0.4.2-beta)** (versão beta mais recente). Use o ZIP identificado na seção Assets. Ao atualizar da Beta 0.3.2, substitua Track.asi, adicione as texturas panel0 a panel7 e a pasta Radio. Preserve UserTracks, track.ini e suas capas. Consulte o guia de instalação.
 
+## 🎬 Showcase mais recente — Beta 0.4.2
+
+[![Track Menu Showcase Beta 0.4.2 — PS5 14.42](https://i.ytimg.com/vi/IAlihTs5Iq4/maxresdefault.jpg)](https://www.youtube.com/watch?v=IAlihTs5Iq4)
+
+**[Assista ao showcase do Track Menu no YouTube (PS5 14.42)](https://www.youtube.com/watch?v=IAlihTs5Iq4)**
+
 ## Recursos
 - **Player musical:** MP3 e WAV PCM locais, subpastas, metadados de título/artista ID3, capas externas, volume, aleatório, repetição, pausa e retomada.
 - **Painel digital:** interface de rádio no carro com capa, informações da faixa, volume, controles de reprodução e minimização automática configurável. Ative em Personalização > Painel digital.

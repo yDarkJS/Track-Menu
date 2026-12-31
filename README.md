@@ -21,6 +21,12 @@ Updating from Beta 0.3.2? Replace Track.asi, add the new panel0–panel7 texture
 
 Download the named ZIP and its SHA-256 file in Assets, not GitHub's automatically generated source archives. Extract it and follow [the installation guide](INSTALLATION.md).
 
+## 🎬 Latest Showcase — Beta 0.4.2
+
+[![Track Menu Showcase Beta 0.4.2 — PS5 14.42](https://i.ytimg.com/vi/IAlihTs5Iq4/maxresdefault.jpg)](https://www.youtube.com/watch?v=IAlihTs5Iq4)
+
+**[Watch Track Menu Showcase on YouTube (PS5 14.42)](https://www.youtube.com/watch?v=IAlihTs5Iq4)**
+
 ## Features
 
 - **Music player:** local MP3 and PCM WAV, subfolders, ID3 title/artist metadata, external cover art, volume, shuffle, repeat, pause/resume and playlist refresh.
