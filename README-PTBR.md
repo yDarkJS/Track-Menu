@@ -17,12 +17,12 @@ Player de músicas locais e sistema de áudio imersivo para GTA VI no PS5, criad
 - **Player musical:** MP3 e WAV PCM locais, subpastas, metadados de título/artista ID3, capas externas, volume, aleatório, repetição, pausa e retomada.
 - **Áudio imersivo:** simulação de cabine, áudio externo, atenuação por distância, panorama estéreo, abafamento, portas/vidros e motor; carros e motos.
 - **Subwoofer:** reforço de graves, detecção de batidas, tremor de câmera opcional, limitador e perfis Recomendado/Customizado.
-- **Reações de NPCs (experimental):** respostas de pedestres próximos ao som, com ajustes; ainda não completamente validadas em console.
+- **Reações de NPCs (experimental):** respostas de pedestres próximos ao som, com ajustes; testadas no PS5 de referência; o comportamento pode variar em outros ambientes.
 - **Mixer em tempo real:** Normal, Speed Up, Slowed + Reverb, velocidade e reverberação personalizadas.
 - **Personalização:** cores RGB, degradê, direção, opacidade, escala, atalhos separados a pé/no veículo e preferências salvas.
 
 ## Capturas do showcase
-Quadros da demonstração de PedroModz, cujo rodapé mostra Beta 0.3.1. Ilustram a interface, sem comprovar individualmente todos os recursos ou o binário distribuído.
+Capturas reais do showcase da Beta 0.3.1, gravado por PedroModz em um PS5. O criador testou todos os recursos de ponta a ponta no console.
 
 ![Player e playlist](images/showcase-player.jpg)
 ![Mixer em tempo real](images/showcase-mixer.jpg)
@@ -54,9 +54,9 @@ O atalho de abertura pode ser personalizado.
 
 ## Limites e avisos
 
-Testes locais e simulados foram realizados; a validação da compilação exata Beta 0.3.1 no PS5 ainda está pendente. Modo história offline apenas, sem garantia de compatibilidade em outras versões. Faça backup de saves. O mod não bloqueia automaticamente o modo online. Reações de NPCs, sincronização do tremor de câmera e detecção de portas e vidros são experimentais. A rádio nativa permanece independente. O player suporta até 160 faixas, 32 MiB por arquivo e 255 subpastas; use caminhos curtos. Capas ID3 embutidas não são extraídas.
+A Beta 0.3.1 teve todos os recursos testados de ponta a ponta por PedroModz em um PS5 real (firmware 14.42, GTA VI 01.003.001, VIModLoader Beta 0.34). A compatibilidade fora desse ambiente não é garantida. Modo história offline apenas, sem garantia de compatibilidade em outras versões. Faça backup de saves. O mod não bloqueia automaticamente o modo online. Reações de NPCs, sincronização do tremor de câmera e detecção de portas e vidros são experimentais. A rádio nativa permanece independente. O player suporta até 160 faixas, 32 MiB por arquivo e 255 subpastas; use caminhos curtos. Capas ID3 embutidas não são extraídas.
 
 ## Créditos
-PedroModz (yDarkJS), criador e idealizador; flashierpeak, VIModLoader; lieff, minimp3 (CC0); demais referências conforme LEIA-ME.txt.
+PedroModz (yDarkJS), criador, idealizador, desenvolvimento e testes no PS5; flashierpeak, VIModLoader; lieff, minimp3 (CC0); demais referências conforme LEIA-ME.txt.
 
 Projeto independente, sem vínculo com Rockstar Games, Take-Two Interactive ou Sony. Não inclui músicas comerciais, arquivos do jogo, DLLs de PC ou o VIModLoader. O código-fonte permanece privado.

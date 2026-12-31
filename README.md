@@ -24,12 +24,12 @@ Download the named ZIP and its SHA-256 file in Assets, not GitHub's automaticall
 - **Music player:** local MP3 and PCM WAV, subfolders, ID3 title/artist metadata, external cover art, volume, shuffle, repeat, pause/resume and playlist refresh.
 - **Immersive audio:** simulated cabin acoustics, external sound, distance attenuation, stereo panning, muffling, doors/windows and engine-aware playback; cars and motorcycles.
 - **Subwoofer:** digital bass boost, beat detection, optional camera shake, peak limiting and Recommended/Custom presets.
-- **Experimental NPC reactions:** configurable nearby pedestrian responses to sound; not fully validated on console.
+- **Experimental NPC reactions:** configurable nearby pedestrian responses to sound; tested on the reference PS5; behavior may vary in other environments.
 - **Real-time mixer:** Normal, Speed Up, Slowed + Reverb, custom speed and reverb.
 - **Customization:** RGB colors, gradient, direction, opacity, scale, separate on-foot and vehicle shortcuts, saved settings.
 
 ## Showcase screenshots
-These stills are from PedroModz's Track Menu demonstration (the footer displays Beta 0.3.1). They illustrate the UI and do not independently validate every feature or the exact distributed binary.
+These screenshots are from PedroModz's real PS5 gameplay showcase of Track Menu Beta 0.3.1. The creator tested every feature end to end on the console.
 
 ![Player and playlist](images/showcase-player.jpg)
 ![Real-time mixer](images/showcase-mixer.jpg)
@@ -62,7 +62,7 @@ The opening shortcut is customizable.
 
 ## Known limits
 
-- Beta 0.3.1 received local/simulated tests; validation of this exact build on a PS5 is pending.
+- Beta 0.3.1 and all of its features were tested end to end by PedroModz on a real PS5 (firmware 14.42, GTA VI 01.003.001, VIModLoader Beta 0.34). Compatibility outside this reference environment is not guaranteed.
 - Story Mode offline only. The mod does not automatically block online mode. Back up saves; beta software may crash.
 - The player is independent of the native GTA radio; it does not automatically mute it or follow cutscenes.
 - Up to 160 tracks, 32 MiB per file and 255 subfolders. Short paths recommended (73-byte relative path limit in the default folder). No embedded ID3 cover extraction.
@@ -71,7 +71,7 @@ The opening shortcut is customizable.
 
 ## Credits
 
-**PedroModz (yDarkJS)** — creator, design, development and console testing of earlier builds.  
+**PedroModz (yDarkJS)** — creator, design, development and end-to-end testing on real PS5 hardware.
 **flashierpeak** — [VIModLoader](https://github.com/flashierpeak/VIModLoader).  
 **lieff** — [minimp3](https://github.com/lieff/minimp3) (CC0); NativeDB references attributed to their respective authors (CC BY 4.0). See the distribution's LEIA-ME.txt for additional credits.
 
