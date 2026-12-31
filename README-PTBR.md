@@ -1,0 +1,51 @@
+# Track Menu • Português (Brasil)
+![Track Menu](images/banner.png)
+
+[English](README.md) · [Instalação](INSTALLATION.md) · [Perguntas frequentes](FAQ.md) · [Histórico](CHANGELOG.md)
+
+**Sua música. Sua viagem. Sua Vice.**
+
+Player de músicas locais e sistema de áudio imersivo para GTA VI no PS5, criado por PedroModz em colaboração com o OpenAI Codex. Distribuição gratuita apenas do mod compilado, sem código-fonte, para modo história offline.
+
+**[Baixar Track Menu Beta 0.3.1](https://github.com/yDarkJS/Track-Menu/releases/tag/v0.3.1-beta)** (pré-lançamento). Use o ZIP identificado na seção Assets.
+
+## Recursos
+- **Player musical:** MP3 e WAV PCM locais, subpastas, metadados de título/artista ID3, capas externas, volume, aleatório, repetição, pausa e retomada.
+- **Áudio imersivo:** simulação de cabine, áudio externo, atenuação por distância, panorama estéreo, abafamento, portas/vidros e motor; carros e motos.
+- **Subwoofer:** reforço de graves, detecção de batidas, tremor de câmera opcional, limitador e perfis Recomendado/Customizado.
+- **Reações de NPCs (experimental):** respostas de pedestres próximos ao som, com ajustes; ainda não completamente validadas em console.
+- **Mixer em tempo real:** Normal, Speed Up, Slowed + Reverb, velocidade e reverberação personalizadas.
+- **Personalização:** cores RGB, degradê, direção, opacidade, escala, atalhos separados a pé/no veículo e preferências salvas.
+
+## Requisitos do ambiente de referência
+
+| Componente | Versão |
+|---|---|
+| GTA VI | 01.003.001 |
+| PS5 | Firmware 14.42 |
+| Ambiente de homebrew já configurado | EL NINO |
+| [VIModLoader](https://github.com/flashierpeak/VIModLoader) | Beta 0.34 |
+| Track Menu | Beta 0.3.1 |
+
+O loader fornece as interfaces de compatibilidade ViceHook.dll, WINMM.dll e KERNEL32.dll; não instale DLLs de Windows separadamente. Não precisa de Leonida, Lua4u, Homestead, Kerosene, ScriptHookV, biblioteca adicional de MP3 ou mod de veículo. Este documento não é um guia de desbloqueio.
+
+## Controles
+| Controle | Ação |
+|---|---|
+| Segure R3 e toque R1 | Abrir/fechar |
+| Direcional cima/baixo | Navegação |
+| Direcional esquerda/direita | Valores e páginas |
+| X | Confirmar |
+| Círculo | Voltar |
+| Quadrado | Reproduzir/pausar com menu aberto |
+
+O atalho de abertura pode ser personalizado.
+
+## Limites e avisos
+
+Testes locais e simulados foram realizados; a validação da compilação exata Beta 0.3.1 no PS5 ainda está pendente. Modo história offline apenas, sem garantia de compatibilidade em outras versões. Faça backup de saves. O mod não bloqueia automaticamente o modo online. Reações de NPCs, sincronização do tremor de câmera e detecção de portas e vidros são experimentais. A rádio nativa permanece independente. O player suporta até 160 faixas, 32 MiB por arquivo e 255 subpastas; use caminhos curtos. Capas ID3 embutidas não são extraídas.
+
+## Créditos
+PedroModz (yDarkJS), criador e idealizador; OpenAI Codex, assistência no desenvolvimento; flashierpeak, VIModLoader; lieff, minimp3 (CC0); demais referências conforme LEIA-ME.txt.
+
+Projeto independente, sem vínculo com Rockstar Games, Take-Two Interactive ou Sony. Não inclui músicas comerciais, arquivos do jogo, DLLs de PC ou o VIModLoader. O código-fonte permanece privado.
