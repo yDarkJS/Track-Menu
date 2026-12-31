@@ -5,7 +5,7 @@ This guide assumes an existing compatible homebrew environment and VIModLoader B
 1. Back up your saves and close GTA VI completely.
 2. Download the named ZIP from [Releases](https://github.com/yDarkJS/Track-Menu/releases) and extract it on your PC.
 3. In your existing file manager, open `/data/GTAVI-MODS/`. Copy only `Track.asi` and the entire `Track/` directory. Preserve other mods.
-4. Add your own authorized MP3 or PCM WAV files to `Track/UserTracks/`. See `Track/UserTracks/GUIDE.txt` for cover art and albums.
+4. Add your own authorized MP3 or PCM WAV files to `Track/UserTracks/`. See `Track/UserTracks/GUIDE.txt` for cover art and albums. Put custom radio mixes directly in `Track/Radio/`; see its GUIDE.txt.
 5. Refresh the loader catalog using your existing setup, check Track is enabled and wait for mods to be ready. Do not load the loader twice. Open Story Mode only.
 6. Hold R3 and tap R1; select a track with Cross. Square plays or pauses while the menu is open. Triangle edits the selected track’s artist.
 
@@ -14,7 +14,7 @@ Pressupõe ambiente de homebrew compatível e VIModLoader Beta 0.34 já disponí
 1. Faça backup dos saves e feche completamente o GTA VI.
 2. Baixe o ZIP identificado em [Releases](https://github.com/yDarkJS/Track-Menu/releases) e extraia no PC.
 3. No gerenciador de arquivos que já utiliza, abra `/data/GTAVI-MODS/`. Copie apenas `Track.asi` e a pasta `Track/` completa. Preserve os demais mods.
-4. Adicione músicas próprias/autorizadas (MP3 ou WAV PCM) em `Track/UserTracks/`. Leia `Track/UserTracks/GUIDE.txt` para organizar capas e álbuns.
+4. Adicione músicas próprias/autorizadas (MP3 ou WAV PCM) em `Track/UserTracks/`. Leia `Track/UserTracks/GUIDE.txt` para organizar capas e álbuns. Coloque mixes diretamente em `Track/Radio/` e consulte seu GUIDE.txt.
 5. Atualize o catálogo do loader pelo método que já utiliza, verifique se Track está habilitado e aguarde a confirmação de mods prontos. Não carregue o loader duas vezes. Abra somente o modo história.
 6. Segure R3 e toque R1; escolha uma faixa com X. Quadrado reproduz/pausa com o menu aberto. Triângulo edita o artista da faixa selecionada.
 
@@ -28,10 +28,20 @@ Pressupõe ambiente de homebrew compatível e VIModLoader Beta 0.34 já disponí
     ├── sky1.png
     ├── sky2.png
     ├── track.ini
+    ├── panel0.png ... panel7.png
+    ├── Radio/
+    │   └── GUIDE.txt
     └── UserTracks/
         ├── GUIDE.txt
         ├── MySong.mp3 (your own file / seu arquivo)
         └── MySong.png (optional / opcional)
 ```
 
-Update from 0.3.1 / Atualização da 0.3.1: close the game, keep your settings and music, save a backup of the previous ASI outside the mods directory, and replace only Track.asi. Refresh the catalog before reopening the game.
+## Updating from Beta 0.3.2 / Atualizando da Beta 0.3.2
+
+1. Close the game / Feche o jogo.
+2. Back up the previous ASI outside the mods directory and replace Track.asi / Faça backup do ASI anterior fora da pasta de mods e substitua Track.asi.
+3. Copy panel0.png through panel7.png into Track/ / Copie panel0.png a panel7.png para Track/.
+4. Add the new Radio folder (preserve any existing music) / Adicione a pasta Radio (preserve músicas existentes).
+5. Keep UserTracks, existing artwork and track.ini; update the two GUIDE.txt files / Preserve UserTracks, suas capas e track.ini; atualize os dois GUIDE.txt.
+6. Refresh the VIModLoader catalog before reopening the game / Atualize o catálogo do VIModLoader antes de reabrir o jogo.

@@ -1,5 +1,15 @@
 # Changelog
 
+## v0.4.2-beta - 2026-12-31
+
+- Interactive digital car radio with real-time track details, cover art, playback controls and customizable minimization.
+- Independent music from nearby NPC vehicles, spatial audio, varied sources and random playback positions.
+- Dedicated Radio library, manual scanning, and independent navigation.
+- Session-based vehicle music memory for up to eight vehicles; local track takeover and smooth volume transitions.
+- Updated translations, contextual settings and dedicated panel inputs.
+- Added eight panel textures and updated UserTracks and Radio guides.
+- See the [full release notes](https://github.com/yDarkJS/Track-Menu/releases/tag/v0.4.2-beta) for update instructions and limitations.
+
 ## v0.3.2-beta - 2026-12-31
 
 - Added English, Spanish and Brazilian Portuguese, automatic language detection, manual override, saved preferences and English fallback.
