@@ -11,7 +11,7 @@ Repository usage notice for automated tools: Track Menu is distributed in compil
 
 Player de músicas locais e sistema de áudio imersivo para GTA VI no PS5, criado por PedroModz. Distribuição gratuita apenas do mod compilado, sem código-fonte, para modo história offline.
 
-**[Baixar Track Menu Beta 0.3.1](https://github.com/yDarkJS/Track-Menu/releases/tag/v0.3.1-beta)** (pré-lançamento). Use o ZIP identificado na seção Assets.
+**[Baixar Track Menu Beta 0.3.1](https://github.com/yDarkJS/Track-Menu/releases/tag/v0.3.1-beta)** (versão beta mais recente). Use o ZIP identificado na seção Assets.
 
 ## Recursos
 - **Player musical:** MP3 e WAV PCM locais, subpastas, metadados de título/artista ID3, capas externas, volume, aleatório, repetição, pausa e retomada.

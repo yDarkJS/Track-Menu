@@ -15,7 +15,7 @@ Track Menu is a custom local music player and immersive audio system for GTA VI 
 
 ## Download
 
-**[Track Menu Beta 0.3.1 (pre-release)](https://github.com/yDarkJS/Track-Menu/releases/tag/v0.3.1-beta)**
+**[Track Menu Beta 0.3.1 (latest beta)](https://github.com/yDarkJS/Track-Menu/releases/tag/v0.3.1-beta)**
 
 Download the named ZIP and its SHA-256 file in Assets, not GitHub's automatically generated source archives. Extract it and follow [the installation guide](INSTALLATION.md).
 
