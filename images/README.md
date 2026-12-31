@@ -1,3 +1,3 @@
 # Images / Imagens
 
-Brand banner for Track Menu. Future verified console screenshots may be added here. / Banner do Track Menu; capturas reais poderão ser adicionadas depois.
+Brand banner and stills from the creator’s showcase. / Banner e quadros da demonstração do criador. No video or audio is distributed.

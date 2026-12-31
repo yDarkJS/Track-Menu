@@ -24,6 +24,13 @@ Download the named ZIP and its SHA-256 file in Assets, not GitHub's automaticall
 - **Real-time mixer:** Normal, Speed Up, Slowed + Reverb, custom speed and reverb.
 - **Customization:** RGB colors, gradient, direction, opacity, scale, separate on-foot and vehicle shortcuts, saved settings.
 
+## Showcase screenshots
+These stills are from PedroModz's Track Menu demonstration (the footer displays Beta 0.3.1). They illustrate the UI and do not independently validate every feature or the exact distributed binary.
+
+![Player and playlist](images/showcase-player.jpg)
+![Real-time mixer](images/showcase-mixer.jpg)
+![Subwoofer and immersion](images/showcase-subwoofer.jpg)
+
 ## Reference environment
 
 | Component | Version |

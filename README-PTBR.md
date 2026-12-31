@@ -17,6 +17,13 @@ Player de músicas locais e sistema de áudio imersivo para GTA VI no PS5, criad
 - **Mixer em tempo real:** Normal, Speed Up, Slowed + Reverb, velocidade e reverberação personalizadas.
 - **Personalização:** cores RGB, degradê, direção, opacidade, escala, atalhos separados a pé/no veículo e preferências salvas.
 
+## Capturas do showcase
+Quadros da demonstração de PedroModz, cujo rodapé mostra Beta 0.3.1. Ilustram a interface, sem comprovar individualmente todos os recursos ou o binário distribuído.
+
+![Player e playlist](images/showcase-player.jpg)
+![Mixer em tempo real](images/showcase-mixer.jpg)
+![Subwoofer e imersão](images/showcase-subwoofer.jpg)
+
 ## Requisitos do ambiente de referência
 
 | Componente | Versão |
