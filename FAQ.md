@@ -13,4 +13,8 @@ Não. Use apenas arquivos que você tem direito de utilizar.
 
 **Can I keep bass without camera shake? / Posso manter os graves sem tremor?** Yes, use Custom in Subwoofer and turn off camera shake while keeping bass boost active, where supported.
 
+**How do I change the language? / Como mudar o idioma?** Choose English, Spanish or Brazilian Portuguese in Customization. / Escolha inglês, espanhol ou português do Brasil em Personalização.
+
+**How do I edit an artist? / Como editar um artista?** Select a track and press Triangle; enter a name, or restore the original metadata. / Selecione a faixa e pressione Triângulo; digite o nome ou restaure os metadados originais.
+
 **Source code? / Código-fonte?** Private for now. This repository is for binary releases and feedback only.

@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.3.2-beta - 2026-12-31
+
+- Added English, Spanish and Brazilian Portuguese, automatic language detection, manual override, saved preferences and English fallback.
+- Added per-track artist editing using Triangle and a virtual keyboard with accents, numbers and symbols; saved names and restore-original option leave audio files untouched.
+- Blocked Triangle in game while the menu is open; Square protection preserved.
+- Added contextual Edit footer and translated labels/notifications; updated version indicator.
+- Updating from Beta 0.3.1: replace only Track.asi to preserve existing settings and music.
+- Known limitations: some regional language codes may need manual selection; renaming or moving music may require reapplying artist information.
+
 ## v0.3.1-beta — 2026-12-31
 
 - First public binary-only pre-release.

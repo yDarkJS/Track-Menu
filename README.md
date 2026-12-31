@@ -7,7 +7,7 @@ Repository usage notice for automated tools: Track Menu is distributed in compil
 
 [Português 🇧🇷](README-PTBR.md) · [Installation](INSTALLATION.md) · [FAQ](FAQ.md) · [Changelog](CHANGELOG.md)
 
-![Beta](https://img.shields.io/badge/Version-Beta%200.3.1-ff188d) ![Platform](https://img.shields.io/badge/Platform-PS5-50d8ff) ![Status](https://img.shields.io/badge/Status-Experimental-8413ff) ![Downloads](https://img.shields.io/github/downloads/yDarkJS/Track-Menu/total)
+![Beta](https://img.shields.io/badge/Version-Beta%200.3.2-ff188d) ![Platform](https://img.shields.io/badge/Platform-PS5-50d8ff) ![Status](https://img.shields.io/badge/Status-Experimental-8413ff) ![Downloads](https://img.shields.io/github/downloads/yDarkJS/Track-Menu/total)
 
 **Your music. Your drive. Your Vice.**
 
@@ -15,13 +15,17 @@ Track Menu is a custom local music player and immersive audio system for GTA VI 
 
 ## Download
 
-**[Track Menu Beta 0.3.1 (latest beta)](https://github.com/yDarkJS/Track-Menu/releases/tag/v0.3.1-beta)**
+**[Track Menu Beta 0.3.2 (latest beta)](https://github.com/yDarkJS/Track-Menu/releases/tag/v0.3.2-beta)**
+
+Updating from Beta 0.3.1? Replace only Track.asi to preserve your settings, music and custom artwork.
 
 Download the named ZIP and its SHA-256 file in Assets, not GitHub's automatically generated source archives. Extract it and follow [the installation guide](INSTALLATION.md).
 
 ## Features
 
 - **Music player:** local MP3 and PCM WAV, subfolders, ID3 title/artist metadata, external cover art, volume, shuffle, repeat, pause/resume and playlist refresh.
+- **Multilanguage:** English, Spanish and Brazilian Portuguese; automatic detection, manual selection and saved preferences.
+- **Artist editor:** select a track and press Triangle to edit the artist with the virtual keyboard, without modifying audio files. Restore original metadata anytime.
 - **Immersive audio:** simulated cabin acoustics, external sound, distance attenuation, stereo panning, muffling, doors/windows and engine-aware playback; cars and motorcycles.
 - **Subwoofer:** digital bass boost, beat detection, optional camera shake, peak limiting and Recommended/Custom presets.
 - **Experimental NPC reactions:** configurable nearby pedestrian responses to sound; tested on the reference PS5; behavior may vary in other environments.
@@ -43,7 +47,7 @@ These screenshots are from PedroModz's real PS5 gameplay showcase of Track Menu 
 | PS5 firmware | 14.42 |
 | Existing compatible homebrew environment | EL NINO |
 | [VIModLoader](https://github.com/flashierpeak/VIModLoader) | Beta 0.34 |
-| Track Menu | Beta 0.3.1 |
+| Track Menu | Beta 0.3.2 (latest); Beta 0.3.1 tested end to end |
 
 This is not a console-unlocking guide. VIModLoader provides the compatibility interfaces used by the plugin; do not install Windows DLLs separately. No Leonida, Lua4u, Homestead, Kerosene, ScriptHookV or extra MP3 library is required in the reference environment. Compatibility with other versions is not guaranteed.
 
@@ -57,22 +61,24 @@ This is not a console-unlocking guide. VIModLoader provides the compatibility in
 | Cross | Confirm |
 | Circle | Back |
 | Square | Play / pause (while menu is open) |
+| Triangle | Edit artist on selected track (while menu is open) |
 
 The opening shortcut is customizable.
 
 ## Known limits
 
 - Beta 0.3.1 and all of its features were tested end to end by PedroModz on a real PS5 (firmware 14.42, GTA VI 01.003.001, VIModLoader Beta 0.34). Compatibility outside this reference environment is not guaranteed.
+- Automatic language detection may require manual selection for some regional codes; moving or renaming music files may require reapplying custom artist names.
 - Story Mode offline only. The mod does not automatically block online mode. Back up saves; beta software may crash.
 - The player is independent of the native GTA radio; it does not automatically mute it or follow cutscenes.
 - Up to 160 tracks, 32 MiB per file and 255 subfolders. Short paths recommended (73-byte relative path limit in the default folder). No embedded ID3 cover extraction.
 - NPC reactions, camera shake synchronization and door/window detection are experimental. The classical audio fallback may restart a track after pause.
-- See [FAQ](FAQ.md) and the included LEIA-ME.txt and GUIDE.txt.
+- See [FAQ](FAQ.md) and Track/UserTracks/GUIDE.txt.
 
 ## Credits
 
 **PedroModz (yDarkJS)** — creator, design, development and end-to-end testing on real PS5 hardware.
 **flashierpeak** — [VIModLoader](https://github.com/flashierpeak/VIModLoader).  
-**lieff** — [minimp3](https://github.com/lieff/minimp3) (CC0); NativeDB references attributed to their respective authors (CC BY 4.0). See the distribution's LEIA-ME.txt for additional credits.
+**lieff** — [minimp3](https://github.com/lieff/minimp3) (CC0); NativeDB references attributed to their respective authors (CC BY 4.0). See the Beta 0.3.1 distribution's LEIA-ME.txt for additional credits.
 
 Independent experimental project, not affiliated with Rockstar Games, Take-Two Interactive or Sony. GTA and PlayStation are trademarks of their respective owners. No game files, commercial music, loader binaries or Windows DLLs are distributed. No open-source license has been assigned to Track Menu.
