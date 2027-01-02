@@ -17,7 +17,7 @@ Não. Use apenas arquivos que você tem direito de utilizar.
 
 **How do I edit an artist? / Como editar um artista?** Select a track and press Triangle; enter a name, or restore the original metadata. / Selecione a faixa e pressione Triângulo; digite o nome ou restaure os metadados originais.
 
-**How do I use the Digital Radio Panel? / Como usar o painel digital?** Enable it under Customization > Digital panel and press Left + Square in a vehicle. / Ative em Personalização > Painel digital e pressione Esquerda + Quadrado no veículo.
+**How do I use the Digital Radio Panel? / Como usar o painel digital?** Hold D-Pad Left in a vehicle, select Radio and press Square to open Multimedia. Square closes it without pausing. / Segure a seta esquerda no veículo, selecione Rádio e pressione Quadrado para abrir a Multimídia. Quadrado fecha sem pausar.
 
 **What goes in Radio? / O que colocar em Radio?** Try separate authorized hip-hop, pop, funk or house mixes. Nearby cars can start at different points in each mix. / Experimente mixes autorizados de hip-hop, pop, funk e house. Os carros próximos podem começar em pontos diferentes de cada mix.
 

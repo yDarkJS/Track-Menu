@@ -1,7 +1,7 @@
 # Installation / Instalação
 
 ## English
-This guide assumes an existing compatible homebrew environment and VIModLoader Beta 0.34. It does not cover unlocking a console.
+This guide assumes an existing compatible homebrew environment and VIModLoader Beta 0.36.2. It does not cover unlocking a console.
 1. Back up your saves and close GTA VI completely.
 2. Download the named ZIP from [Releases](https://github.com/yDarkJS/Track-Menu/releases) and extract it on your PC.
 3. In your existing file manager, open `/data/GTAVI-MODS/`. Copy only `Track.asi` and the entire `Track/` directory. Preserve other mods.
@@ -10,7 +10,7 @@ This guide assumes an existing compatible homebrew environment and VIModLoader B
 6. Hold R3 and tap R1; select a track with Cross. Square plays or pauses while the menu is open. Triangle edits the selected track’s artist.
 
 ## Português
-Pressupõe ambiente de homebrew compatível e VIModLoader Beta 0.34 já disponíveis. Não ensina a desbloquear o console.
+Pressupõe ambiente de homebrew compatível e VIModLoader Beta 0.36.2 já disponíveis. Não ensina a desbloquear o console.
 1. Faça backup dos saves e feche completamente o GTA VI.
 2. Baixe o ZIP identificado em [Releases](https://github.com/yDarkJS/Track-Menu/releases) e extraia no PC.
 3. No gerenciador de arquivos que já utiliza, abra `/data/GTAVI-MODS/`. Copie apenas `Track.asi` e a pasta `Track/` completa. Preserve os demais mods.
@@ -29,6 +29,7 @@ Pressupõe ambiente de homebrew compatível e VIModLoader Beta 0.34 já disponí
     ├── sky2.png
     ├── track.ini
     ├── panel0.png ... panel7.png
+    ├── fm/ (seven FM artwork and button assets)
     ├── Radio/
     │   └── GUIDE.txt
     └── UserTracks/
@@ -37,7 +38,13 @@ Pressupõe ambiente de homebrew compatível e VIModLoader Beta 0.34 já disponí
         └── MySong.png (optional / opcional)
 ```
 
-## Updating from Beta 0.3.2 / Atualizando da Beta 0.3.2
+## Updating from Beta 0.4.2 / Atualizando da Beta 0.4.2
+
+Use the dedicated update ZIP. Back up the previous Track.asi and merge the contents of GTAVI-MODS into /data/GTAVI-MODS/. Replace Track.asi and copy the complete Track/fm/ folder. Keep UserTracks, Radio, existing custom artwork and track.ini. The full ZIP includes optional new default.png. Refresh the loader catalog before reopening the game. Hold D-pad Left, select Radio and press Square to open Multimedia.
+
+Use o ZIP de atualização. Faça backup do Track.asi anterior e mescle o conteúdo de GTAVI-MODS em /data/GTAVI-MODS/. Substitua Track.asi e copie toda a pasta Track/fm/. Preserve UserTracks, Radio, capas personalizadas e track.ini. O ZIP completo inclui a nova capa padrão default.png, opcional para quem atualiza. Atualize o catálogo do loader antes de reabrir o jogo. Segure a seta esquerda, selecione Rádio e pressione Quadrado para abrir a Multimídia.
+
+## Historical: Updating from Beta 0.3.2 to 0.4.2 / Histórico: da Beta 0.3.2 para 0.4.2
 
 1. Close the game / Feche o jogo.
 2. Back up the previous ASI outside the mods directory and replace Track.asi / Faça backup do ASI anterior fora da pasta de mods e substitua Track.asi.
