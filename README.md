@@ -21,6 +21,12 @@ Updating from Beta 0.4.2? Download the update ZIP. Replace Track.asi and merge t
 
 Download the named ZIP and its SHA-256 file in Assets, not GitHub's automatically generated source archives. Extract it and follow [the installation guide](INSTALLATION.md).
 
+## Beta 0.4.10 — Native Track Menu FM
+
+![Track Menu FM in the native vehicle radio selector, with title, artist and Multimedia prompt](images/showcase-native-radio.png)
+
+Real PS5 gameplay capture supplied by PedroModz.
+
 ## 🎬 Previous Showcase — Beta 0.4.2
 
 [![Track Menu Showcase Beta 0.4.2 — PS5 14.42](https://i.ytimg.com/vi/IAlihTs5Iq4/maxresdefault.jpg)](https://www.youtube.com/watch?v=IAlihTs5Iq4)
